@@ -24,6 +24,8 @@ Let's look at an example.
 
 You should be able to predict what happens if you put `flex: 1` on the `.item` by now. Give it a shot before we move on!
 
+Just remeber that the default behaviour for the flex property corresponds to `flex: 0 1 auto`.
+
 Adding `flex: 1` to `.item` makes each of the items grow to fill the available space, but what if we wanted them to stay the same width, but distribute themselves differently inside the container? We can do this!
 
 Remove `flex: 1` from `.item` and add `justify-content: space-between` to `.container`. Doing so should give you something like this:
